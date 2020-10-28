@@ -168,6 +168,7 @@
     100*(200512) +100*(4B28+10*(100+312)) = 20506000(B) ≈ 19.5 (MB)
 ## 4. Запросы
   Создание нового пользователя:
+
   db.users.insertOne(
    '_id': id,
    'email': email,
@@ -178,10 +179,15 @@
    'order_status': [],
    'customer': customer
   )
+
   Подсчет общего числа пользователей:
+
   db.users.count()
+
   Подсчет общего числа заказов:
+
   db.orders.count()
+
 # SQL Модель данных
 ## 1. Графическое представление
 ![SQL модель](https://github.com/moevm/nosql2h20-crowdsource-mongo/blob/master/data_model/s0d5RlCSN8s.jpg)
